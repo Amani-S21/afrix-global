@@ -69,9 +69,9 @@ export default {
       },
 
       tagline: {
-        train: "We train.",
-        create: "We create.",
-        connect: "We connect.",
+        train: "We Train",
+        create: "We Create",
+        connect: "We Connect",
       },
 
       imageAlt:
@@ -499,6 +499,87 @@ export default {
         "Applications for the next Baobab cohort are open. Train with the best, deploy on real projects, and launch your global career.",
       primary: "Apply Now",
       secondary: "See student work",
+    },
+  },
+  talent4Startups: {
+    hero: {
+      title: "Connecting African talent with global startup opportunities",
+      description: "A network linking the continent’s best digital talent to startups and international projects, creating opportunity on both sides.",
+      join: "Join Talent 4 Startups",
+      hire: "Hire talent",
+      imageAlt: "Afrix Global designers and developers at work",
+    },
+    steps: {
+      eyebrow: "How it works",
+      title: "From talent to deployment in three steps",
+      items: [
+        { title: "We match", description: "We pair vetted African talent with startups and projects that fit their skills." },
+        { title: "We onboard", description: "Talent is project-ready from day one, with support throughout the engagement." },
+        { title: "We deploy", description: "Talent delivers real work on international projects and builds a global track record." },
+      ],
+    },
+    benefits: {
+      eyebrow: "Benefits",
+      title: "Built for talent and startups",
+      talent: {
+        title: "For talent",
+        description: "Access international opportunities, collaborate with innovative companies, and build a global career through meaningful projects.",
+        imageAlt: "African digital talent working remotely",
+        items: ["Access to international projects and clients", "Competitive global compensation", "Mentorship and continuous upskilling", "A portfolio of real-world work"],
+      },
+      startups: {
+        title: "For startups",
+        description: "Scale faster with vetted African professionals who are ready to contribute from day one.",
+        imageAlt: "Startup team collaborating on a project",
+        items: ["Vetted, project-ready digital talent", "Faster hiring at competitive rates", "Flexible engagement models", "A reliable partner for scaling teams"],
+      },
+    },
+    stories: {
+      eyebrow: "Success stories",
+      title: "Partnerships that deliver",
+      items: [
+        { quote: "We scaled our engineering team in weeks with talent that delivered from day one.", name: "Lina Costa", role: "CTO, FinFlow (Lisbon)" },
+        { quote: "Talent 4 Startups connected me to clients I could never have reached alone.", name: "Ibrahim Sow", role: "Backend Engineer, Accra" },
+      ],
+    },
+    cta: {
+      title: "Build your global career or your global team",
+      description: "Join the Talent 4 Startups network and connect to opportunity, wherever it is.",
+      primary: "Join Talent 4 Startups",
+      secondary: "See our work",
+    },
+  },
+  innovationHub: {
+    hero: {
+      eyebrow: "Innovation Hub",
+      title: "Where ideas become scalable African startups",
+      description: "A physical and digital ecosystem built for innovation, bringing founders, talent, mentors, and investors together.",
+      cta: "Join the Hub",
+    },
+    imageAlt: "Afrix Global Innovation Hub collaborative workspace",
+    activities: {
+      eyebrow: "What happens here",
+      title: "Everything founders need to build",
+      items: [
+        { title: "Startup incubation", description: "From idea to launch with structured incubation and the right resources." },
+        { title: "Hackathons", description: "High-energy events where ideas become working prototypes." },
+        { title: "Mentorship", description: "Guidance from founders, operators, and industry experts." },
+        { title: "Investor networking", description: "Connections with investors ready to back African innovation." },
+        { title: "Coworking space", description: "A professional space designed for builders and collaboration." },
+        { title: "Founder support", description: "Operational and strategic support at every stage of growth." },
+      ],
+    },
+    goal: {
+      eyebrow: "Our goal",
+      title: "Turn ideas into scalable African startups",
+      description: "The Innovation Hub shortens the distance between an idea and a thriving company by providing the environment, network, and access to capital founders need.",
+      imageAlt: "Hackathon at the Innovation Hub",
+    },
+    cta: {
+      title: "Have an idea worth building?",
+      description: "Bring it to the Innovation Hub. We’ll help you turn it into a startup that scales.",
+      primary: "Join the Hub",
+      secondary: "See the startups we’ve built",
     },
   },
   projects: {

@@ -69,9 +69,9 @@ export default {
       },
 
       tagline: {
-        train: "Nous formons.",
-        create: "Nous créons.",
-        connect: "Nous connectons.",
+        train: "Nous formons",
+        create: "Nous créons",
+        connect: "Nous connectons",
       },
 
       imageAlt:
@@ -544,6 +544,87 @@ export default {
         "Soutenez la transformation numérique de l'Afrique. Construisons ensemble l'avenir du talent et de l'innovation.",
       primary: "Devenir Partenaire",
       secondary: "Voir notre impact",
+    },
+  },
+  talent4Startups: {
+    hero: {
+      title: "Connecter les talents africains aux startups du monde entier",
+      description: "Un réseau qui relie les meilleurs talents du continent aux startups et aux projets internationaux, créant des opportunités pour chacun.",
+      join: "Rejoindre Talent 4 Startups",
+      hire: "Recruter des talents",
+      imageAlt: "Designers et développeurs Afrix Global au travail",
+    },
+    steps: {
+      eyebrow: "Notre fonctionnement",
+      title: "Du talent au déploiement en trois étapes",
+      items: [
+        { title: "Nous sélectionnons", description: "Nous associons des talents africains qualifiés aux startups et projets adaptés à leurs compétences." },
+        { title: "Nous intégrons", description: "Les talents sont prêts à contribuer dès le premier jour et bénéficient d’un accompagnement continu." },
+        { title: "Nous déployons", description: "Les talents réalisent des missions internationales concrètes et développent leur expérience mondiale." },
+      ],
+    },
+    benefits: {
+      eyebrow: "Avantages",
+      title: "Conçu pour les talents et les startups",
+      talent: {
+        title: "Pour les talents",
+        description: "Accédez à des opportunités internationales, collaborez avec des entreprises innovantes et développez une carrière mondiale.",
+        imageAlt: "Talent numérique africain travaillant à distance",
+        items: ["Accès à des projets et clients internationaux", "Rémunération compétitive", "Mentorat et perfectionnement continu", "Portfolio composé de projets réels"],
+      },
+      startups: {
+        title: "Pour les startups",
+        description: "Accélérez votre croissance avec des professionnels africains qualifiés, prêts à contribuer dès le premier jour.",
+        imageAlt: "Équipe de startup collaborant sur un projet",
+        items: ["Talents numériques qualifiés et opérationnels", "Recrutement plus rapide à un coût compétitif", "Formules de collaboration flexibles", "Partenaire fiable pour renforcer vos équipes"],
+      },
+    },
+    stories: {
+      eyebrow: "Témoignages",
+      title: "Des collaborations qui produisent des résultats",
+      items: [
+        { quote: "Nous avons renforcé notre équipe technique en quelques semaines avec des talents efficaces dès le premier jour.", name: "Lina Costa", role: "Directrice technique, FinFlow (Lisbonne)" },
+        { quote: "Talent 4 Startups m’a donné accès à des clients que je n’aurais jamais pu atteindre seul.", name: "Ibrahim Sow", role: "Ingénieur backend, Accra" },
+      ],
+    },
+    cta: {
+      title: "Construisez votre carrière mondiale ou votre équipe internationale",
+      description: "Rejoignez le réseau Talent 4 Startups et accédez aux opportunités, où qu’elles soient.",
+      primary: "Rejoindre Talent 4 Startups",
+      secondary: "Voir nos réalisations",
+    },
+  },
+  innovationHub: {
+    hero: {
+      eyebrow: "Pôle d’innovation",
+      title: "Là où les idées deviennent des startups africaines évolutives",
+      description: "Un écosystème physique et numérique conçu pour l’innovation, réunissant entrepreneurs, talents, mentors et investisseurs.",
+      cta: "Rejoindre le Hub",
+    },
+    imageAlt: "Espace de collaboration de l’Innovation Hub Afrix Global",
+    activities: {
+      eyebrow: "Ce qui s’y passe",
+      title: "Tout ce dont les entrepreneurs ont besoin pour construire",
+      items: [
+        { title: "Incubation de startups", description: "De l’idée au lancement grâce à un accompagnement structuré et aux ressources adaptées." },
+        { title: "Hackathons", description: "Des événements intensifs où les idées deviennent des prototypes fonctionnels." },
+        { title: "Mentorat", description: "Les conseils d’entrepreneurs, d’opérateurs et d’experts du secteur." },
+        { title: "Réseau d’investisseurs", description: "Des connexions avec des investisseurs prêts à soutenir l’innovation africaine." },
+        { title: "Espace de coworking", description: "Un espace professionnel pensé pour la création et la collaboration." },
+        { title: "Accompagnement des fondateurs", description: "Un soutien opérationnel et stratégique à chaque étape de la croissance." },
+      ],
+    },
+    goal: {
+      eyebrow: "Notre objectif",
+      title: "Transformer les idées en startups africaines évolutives",
+      description: "L’Innovation Hub réduit la distance entre une idée et une entreprise prospère en offrant l’environnement, le réseau et l’accès au financement nécessaires.",
+      imageAlt: "Hackathon organisé à l’Innovation Hub",
+    },
+    cta: {
+      title: "Vous avez une idée qui mérite d’être développée ?",
+      description: "Présentez-la à l’Innovation Hub. Nous vous aiderons à en faire une startup capable de grandir.",
+      primary: "Rejoindre le Hub",
+      secondary: "Voir les startups créées",
     },
   },
   projects: {
