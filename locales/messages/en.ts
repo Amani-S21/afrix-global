@@ -51,8 +51,8 @@ export default {
       platforms: "Business platforms",
       software: "Custom software",
       design: "UI/UX design",
-      cloud: "Cloud & API",
-      data: "Data & AI",
+      english: "English training",
+      logistics: "Humanitarian logistics",
     },
     hero: {
       badge: "Software engineering · Product design · Innovation",
@@ -79,14 +79,14 @@ export default {
     },
 
     expertise: {
-      eyebrow: "Software engineering",
-      title: "Digital solutions designed to last",
+      eyebrow: "Expertise & training",
+      title: "Solutions and skills that move you forward",
       description:
-        "We bring strategy, design, and technology together to create fast, intuitive products aligned with each organisation's goals.",
+        "From digital services to professional English and humanitarian logistics, we provide solutions and training tailored to people and organisations.",
       standards: {
-        performance: "Performance",
-        security: "Security",
-        scalability: "Scalability",
+        practical: "Practical approach",
+        quality: "Quality",
+        impact: "Impact",
       },
       items: {
         web: {
@@ -99,10 +99,15 @@ export default {
           description:
             "Internal tools, management systems, and business solutions tailored to your workflows.",
         },
-        cloud: {
-          title: "Cloud & integrations",
+        english: {
+          title: "English training",
           description:
-            "APIs, automation, and reliable architectures that connect and scale your services.",
+            "Practical learning paths that strengthen professional communication in English.",
+        },
+        logistics: {
+          title: "Humanitarian logistics",
+          description:
+            "Operational skills designed for humanitarian missions and real field conditions.",
         },
       },
     },
@@ -183,7 +188,8 @@ export default {
 
       items: {
         web: "Web Development",
-        ai: "Data & AI",
+        english: "English training",
+        logistics: "Humanitarian logistics",
         uiux: "UI/UX Design",
         marketing: "Digital Marketing",
       },
@@ -440,10 +446,15 @@ export default {
         description:
           "Build production-ready web applications with modern frameworks and best practices.",
       },
-      ai: {
-        title: "Data & AI",
+      english: {
+        title: "English training",
         description:
-          "Turn data into intelligence with machine learning, analytics, and AI tooling.",
+          "Build practical professional English for international work and collaboration.",
+      },
+      logistics: {
+        title: "Humanitarian logistics",
+        description:
+          "Master supply-chain fundamentals for humanitarian and field operations.",
       },
       design: {
         title: "UI/UX Design",

@@ -8,18 +8,18 @@ import {
   SectionHeading,
 } from "@/components/site";
 import {
-  BrainCircuit,
   Briefcase,
-  CloudCog,
   Code2,
   Database,
   GraduationCap,
+  Languages,
   Megaphone,
   MonitorSmartphone,
   Plus,
   Rocket,
   Search,
   ShieldCheck,
+  Truck,
   PenTool,
   Workflow,
 } from "lucide-react";
@@ -30,7 +30,7 @@ import { useScopedI18n } from "@/locales/client";
 /* ---------- Capabilities ticker ---------- */
 export function CapabilitiesTicker() {
   const t = useScopedI18n("home.ticker");
-  const keys = ["web", "platforms", "software", "design", "cloud", "data"] as const;
+  const keys = ["web", "platforms", "software", "design", "english", "logistics"] as const;
   const items = [...keys, ...keys];
 
   return (
@@ -63,13 +63,14 @@ export function CapabilitiesTicker() {
   );
 }
 
-/* ---------- Software engineering ---------- */
+/* ---------- Expertise and training ---------- */
 export function SoftwareExpertise() {
   const t = useScopedI18n("home.expertise");
   const capabilities = [
     { icon: MonitorSmartphone, key: "web" },
     { icon: Database, key: "software" },
-    { icon: CloudCog, key: "cloud" },
+    { icon: Languages, key: "english" },
+    { icon: Truck, key: "logistics" },
   ] as const;
 
   return (
@@ -81,7 +82,7 @@ export function SoftwareExpertise() {
           description={t("description")}
         />
         <div className="flex flex-wrap gap-3 lg:justify-end">
-          {(["performance", "security", "scalability"] as const).map((key) => (
+          {(["practical", "quality", "impact"] as const).map((key) => (
             <span
               key={key}
               className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-white/70"
@@ -92,7 +93,7 @@ export function SoftwareExpertise() {
         </div>
       </div>
 
-      <div className="mt-12 grid overflow-hidden rounded-lg border border-border md:grid-cols-3">
+      <div className="mt-12 grid overflow-hidden rounded-lg border border-border md:grid-cols-2 xl:grid-cols-4">
         {capabilities.map(({ icon: Icon, key }, index) => (
           <motion.article
             key={key}
@@ -101,7 +102,7 @@ export function SoftwareExpertise() {
             whileHover={{ y: -6 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.45, delay: index * 0.06 }}
-            className="group relative min-h-72 border-b border-border bg-card p-7 transition-colors hover:bg-white md:border-r md:border-b-0 md:last:border-r-0"
+            className="group relative min-h-72 border-b border-border bg-card p-7 transition-colors hover:bg-white md:border-r md:nth-[2n]:border-r-0 xl:border-b-0 xl:nth-[2n]:border-r xl:last:border-r-0"
           >
             <div className="flex items-start justify-between">
               <div className="flex h-12 w-12 items-center justify-center rounded-md border border-white/15 bg-black text-white transition-colors group-hover:border-black/15">
@@ -258,7 +259,8 @@ export function ProgramsOverview() {
   const programT = useScopedI18n("home.programs");
   const programs = [
     { icon: Code2, title: programT("items.web") },
-    { icon: BrainCircuit, title: programT("items.ai") },
+    { icon: Languages, title: programT("items.english") },
+    { icon: Truck, title: programT("items.logistics") },
     { icon: PenTool, title: programT("items.uiux") },
     { icon: Megaphone, title: programT("items.marketing") },
   ];

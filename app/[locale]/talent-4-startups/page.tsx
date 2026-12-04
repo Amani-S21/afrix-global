@@ -203,7 +203,7 @@ export default function Talent4StartupsPage() {
 
         <div className="mt-10 grid gap-4 md:grid-cols-2">
           <MediaZone
-            src="/images/talent1.jpg"
+            src="/images/talents.jpg"
             alt="Developer working remotely"
             aspect="aspect-[4/3]"
           />
@@ -218,7 +218,7 @@ export default function Talent4StartupsPage() {
             aspect="aspect-[4/3]"
           />
           <MediaZone
-            src="/images/talent4.jpg"
+            src="/images/tacite.jpg"
             alt="Team meeting"
             aspect="aspect-[4/3]"
           />

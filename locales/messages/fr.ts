@@ -50,8 +50,8 @@ export default {
       platforms: "Plateformes métiers",
       software: "Logiciels sur mesure",
       design: "Design UI/UX",
-      cloud: "Cloud & API",
-      data: "Data & IA",
+      english: "Formation d'anglais",
+      logistics: "Logistique humanitaire",
     },
     hero: {
       badge: "Ingénierie logicielle · Design produit · Innovation",
@@ -79,14 +79,14 @@ export default {
     },
 
     expertise: {
-      eyebrow: "Ingénierie logicielle",
-      title: "Des solutions numériques conçues pour durer",
+      eyebrow: "Expertises & formations",
+      title: "Des solutions et des compétences pour aller plus loin",
       description:
-        "Nous réunissons stratégie, design et technologie pour construire des produits rapides, intuitifs et adaptés aux objectifs de chaque organisation.",
+        "Du numérique à l’anglais professionnel et à la logistique humanitaire, nous proposons des solutions et des formations adaptées aux besoins des personnes et des organisations.",
       standards: {
-        performance: "Performance",
-        security: "Sécurité",
-        scalability: "Évolutivité",
+        practical: "Approche pratique",
+        quality: "Qualité",
+        impact: "Impact",
       },
       items: {
         web: {
@@ -99,10 +99,15 @@ export default {
           description:
             "Outils internes, systèmes de gestion et solutions métier adaptés à vos processus.",
         },
-        cloud: {
-          title: "Cloud & intégrations",
+        english: {
+          title: "Formation d'anglais",
           description:
-            "API, automatisations et architectures fiables pour connecter et faire évoluer vos services.",
+            "Des parcours pratiques pour renforcer la communication professionnelle en anglais.",
+        },
+        logistics: {
+          title: "Logistique humanitaire",
+          description:
+            "Des compétences opérationnelles adaptées aux missions humanitaires et aux réalités du terrain.",
         },
       },
     },
@@ -183,7 +188,8 @@ export default {
 
       items: {
         web: "Développement Web",
-        ai: "Data & IA",
+        english: "Formation d'anglais",
+        logistics: "Logistique humanitaire",
         uiux: "UI/UX Design",
         marketing: "Marketing Digital",
       },
@@ -367,10 +373,16 @@ export default {
       },
 
 
-      ai: {
-        title: "Data & Intelligence Artificielle",
+      english: {
+        title: "Formation d'anglais",
         description:
-          "Transformez les données en opportunités grâce à l’analyse, au machine learning et aux outils d’intelligence artificielle.",
+          "Développez un anglais professionnel utile pour travailler et collaborer à l'international.",
+      },
+
+      logistics: {
+        title: "Logistique humanitaire",
+        description:
+          "Maîtrisez les fondamentaux de la chaîne logistique appliquée aux opérations humanitaires.",
       },
 
       design: {

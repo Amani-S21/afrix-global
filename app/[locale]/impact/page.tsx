@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getScopedI18n } from "@/locales/server";
 import {
   PageHero,
@@ -52,7 +53,7 @@ export default async function ImpactPage() {
       {/* COMMUNITY IMAGE */}
       <Section className="bg-card/40">
         <MediaZone
-          src="/images/community.png"
+          src="/images/impact.jpg"
           alt={t("community.alt")}
           aspect="aspect-[16/9]"
         />
@@ -73,10 +74,12 @@ export default async function ImpactPage() {
                 className="flex flex-col gap-6 bg-background p-8"
               >
                 <div className="relative aspect-[4/3] overflow-hidden rounded-sm border border-border">
-                  <img
-                    src="/images/talent.png"
+                  <Image
+                    src="/images/talents.jpg"
                     alt={name}
+                    fill
                     className="h-full w-full object-cover"
+                    sizes="(max-width: 768px) 100vw, 33vw"
                   />
                 </div>
                 <div>

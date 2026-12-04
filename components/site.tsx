@@ -155,7 +155,7 @@ export function MediaZone({
         className,
       )}
     >
-      <Image src={src || "/placeholder.svg"} alt={alt} fill className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]" sizes="(max-width: 1024px) 100vw, 50vw" />
+      <Image src={src || "/images/brand.jpg"} alt={alt} fill className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]" sizes="(max-width: 1024px) 100vw, 50vw" />
       {caption ? (
         <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-background/90 to-transparent p-4">
           <p className="text-sm font-medium text-foreground">{caption}</p>
