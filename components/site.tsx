@@ -147,20 +147,42 @@ export function MediaZone({
   return (
     <div
       className={cn(
-        "group relative overflow-hidden border border-border bg-card shadow-2xl shadow-black/20",
-        shape === "left" && "media-organic-left",
-        shape === "right" && "media-organic-right",
-        shape === "soft" && "rounded-lg",
+        "group relative isolate",
         aspect,
         className,
       )}
     >
-      <Image src={src || "/images/brand.jpg"} alt={alt} fill className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]" sizes="(max-width: 1024px) 100vw, 50vw" />
-      {caption ? (
-        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-background/90 to-transparent p-4">
-          <p className="text-sm font-medium text-foreground">{caption}</p>
-        </div>
-      ) : null}
+      <div
+        aria-hidden="true"
+        className={cn(
+          "absolute inset-0 -z-10 rounded-[1.75rem] border border-brand-blue/30 bg-brand-blue/10 transition-transform duration-500",
+          shape === "left" && "translate-x-2 translate-y-2 sm:translate-x-3 sm:translate-y-3",
+          shape === "right" && "-translate-x-2 translate-y-2 sm:-translate-x-3 sm:translate-y-3",
+          shape === "soft" && "translate-y-2",
+        )}
+      />
+      <div className="absolute inset-0 overflow-hidden rounded-[1.75rem] border border-white/15 bg-card shadow-[0_24px_70px_-28px_rgba(0,0,0,0.75)] ring-1 ring-black/10">
+        <Image
+          src={src || "/images/brand.jpg"}
+          alt={alt}
+          fill
+          className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+          sizes="(max-width: 1024px) 100vw, 50vw"
+        />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-white/[0.04]" />
+        {caption ? (
+          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 to-transparent p-5 pt-12">
+            <p className="text-sm font-medium text-white">{caption}</p>
+          </div>
+        ) : null}
+      </div>
+      <span
+        aria-hidden="true"
+        className={cn(
+          "absolute top-5 z-10 h-px w-12 bg-white/70 shadow-sm",
+          shape === "right" ? "right-5" : "left-5",
+        )}
+      />
     </div>
   )
 }

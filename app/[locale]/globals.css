@@ -142,22 +142,3 @@
   color: white;
 }
 
-@layer components {
-  .media-organic-left {
-    border-radius: 2.75rem 1rem 2.75rem 1rem;
-  }
-
-  .media-organic-right {
-    border-radius: 1rem 2.75rem 1rem 2.75rem;
-  }
-
-  @media (min-width: 768px) {
-    .media-organic-left {
-      border-radius: 5.5rem 1.25rem 5.5rem 1.25rem;
-    }
-
-    .media-organic-right {
-      border-radius: 1.25rem 5.5rem 1.25rem 5.5rem;
-    }
-  }
-}
